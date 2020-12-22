@@ -1,5 +1,5 @@
 # 🔧 Changelog
-#### v1.1 Initial Released (22nd December 2020):
+#### v1.1 Dark Mode (22nd December 2020):
 * Added Darkmode.
 * Bug Fixes.
 
