@@ -1,4 +1,4 @@
-📚 About
+# 📚 About
 Discord BOT Dashboard is made to make Discord BOT Development easy, designed to create applications without having to write a single line of code while using a user friendly Web-Dashboard!
 
 <h4 id="contact">Contact</h4>
